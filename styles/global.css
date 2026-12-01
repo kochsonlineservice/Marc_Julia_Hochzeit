@@ -76,3 +76,15 @@ select {
 .back-link:hover {
     color: var(--primary-dark);
 }
+
+body.seite-index {
+    background-image: none;
+    background-attachment: scroll;
+}
+
+/* Hintergrundbild nur auf der Hauptseite entfernen */
+body.seite-index {
+    background-image: none !important;
+    background-attachment: scroll;
+    background-color: var(--background-color);
+}

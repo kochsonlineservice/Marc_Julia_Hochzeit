@@ -143,7 +143,7 @@ function getMainTemplate() {
 
                 <div class="geschichte-karte">
                     <img
-                        src="./assets/img/julia1.png"
+                        src="./assets/img/unsere-geschichte-1.webp"
                         alt="Julia und Marc"
                     >
                     <h3>Unser Kennenlernen</h3>
@@ -151,7 +151,7 @@ function getMainTemplate() {
 
                 <div class="geschichte-karte">
                     <img
-                        src="./assets/img/julia1.png"
+                        src="./assets/img/unsere-geschichte-2.jpeg"
                         alt="Julia und Marc"
                     >
                     <h3>Gemeinsame Wege</h3>
@@ -198,10 +198,18 @@ function getMainTemplate() {
                 </div>
 
                 <div class="hochzeit-info">
-                    <span class="hochzeit-icon">♡</span>
-                    <h3>Wo?</h3>
-                    <p>Sonnenhof Eventlocation / Gewächshaus</p>
-                </div>
+    <span class="hochzeit-icon">♡</span>
+    <h3>Wo?</h3>
+    <p>
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Sonnenhof+1%2C+70378+Stuttgart-M%C3%BChlhausen"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Sonnenhof Eventlocation / Gewächshaus
+        </a>
+    </p>
+</div>
 
                 <div class="hochzeit-info">
                     <span class="hochzeit-icon">♡</span>
@@ -352,9 +360,9 @@ function getLocationTemplate() {
                 Hier feiern Marc & Julia ihren besonderen Tag.
             </p>
 
-            <a href="./location.html" class="location-button">
-                Zur Location
-            </a>
+           <a href="./location.html" class="location-button" target="_blank">
+    Zur Location
+</a>
 
         </section>
     `;
@@ -380,6 +388,9 @@ function getFooterTemplate() {
             >
                 Impressum
             </a>
+            <a href="./datenschutz.html">
+    Datenschutz
+</a>
 
         </footer>
     `;
