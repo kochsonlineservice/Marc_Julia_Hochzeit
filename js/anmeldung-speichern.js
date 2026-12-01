@@ -215,16 +215,16 @@ anmeldeformular.addEventListener("submit", async function (event) {
     }
 
 });
-
+absageSchliessen
 
 // ======================================
 // DIALOGE SCHLIESSEN
 // ======================================
 
 absageSchliessen.addEventListener("click", function () {
-    window.location.reload();
+    window.location.href = "./index.html";
 });
 
 erfolgSchliessen.addEventListener("click", function () {
-    window.location.reload();
+    window.location.href = "./index.html";
 });

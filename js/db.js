@@ -33,6 +33,16 @@ const firebaseConfig = {
 
 
 // ======================================
+// RECAPTCHA ENTERPRISE KONFIGURATION
+// ======================================
+
+// Öffentlicher Website-Schlüssel von Google
+
+const recaptchaSiteKey =
+    "6Lf09zMuAAAAAAuS6nUREnSpHksiKZjaj7McRrqa";
+
+
+// ======================================
 // FIREBASE INITIALISIEREN
 // ======================================
 
@@ -41,12 +51,46 @@ window.firebaseReady = (async function () {
     const version = "13.3.0";
     const base = `https://www.gstatic.com/firebasejs/${version}`;
 
-    // Firebase App
+
+    // ==================================
+    // FIREBASE MODULE LADEN
+    // ==================================
 
     const { initializeApp } =
         await import(`${base}/firebase-app.js`);
 
-    // Firebase Datenbank
+    const {
+        initializeAppCheck,
+        ReCaptchaEnterpriseProvider,
+        getToken
+    } = await import(`${base}/firebase-app-check.js`);
+
+
+    // ==================================
+    // FIREBASE APP ERSTELLEN
+    // ==================================
+
+    const app = initializeApp(firebaseConfig);
+
+
+    // ==================================
+    // FIREBASE APP CHECK AKTIVIEREN
+    // ==================================
+
+    const appCheck = initializeAppCheck(app, {
+
+        provider: new ReCaptchaEnterpriseProvider(
+            recaptchaSiteKey
+        ),
+
+        isTokenAutoRefreshEnabled: true
+
+    });
+
+
+    // ==================================
+    // FIREBASE DATENBANK
+    // ==================================
 
     const {
         getDatabase,
@@ -57,7 +101,10 @@ window.firebaseReady = (async function () {
         serverTimestamp
     } = await import(`${base}/firebase-database.js`);
 
-    // Firebase Authentifizierung
+
+    // ==================================
+    // FIREBASE AUTHENTIFIZIERUNG
+    // ==================================
 
     const {
         getAuth,
@@ -71,8 +118,6 @@ window.firebaseReady = (async function () {
     // ==================================
     // APP UND DIENSTE ERSTELLEN
     // ==================================
-
-    const app = initializeApp(firebaseConfig);
 
     const database = getDatabase(app);
     const auth = getAuth(app);
@@ -109,6 +154,7 @@ window.firebaseReady = (async function () {
 
 
     console.log("Firebase erfolgreich verbunden!");
+    console.log("Firebase App Check initialisiert!");
     console.log("Angemeldeter Benutzer:", user.uid);
 
 
@@ -118,6 +164,7 @@ window.firebaseReady = (async function () {
 
     return {
         app,
+        appCheck,
         database,
         auth,
 
@@ -126,6 +173,8 @@ window.firebaseReady = (async function () {
         get,
         update,
         serverTimestamp,
+
+        getToken,
 
         onAuthStateChanged,
         signInWithEmailAndPassword,

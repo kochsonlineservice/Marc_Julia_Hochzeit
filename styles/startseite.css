@@ -10,9 +10,9 @@
 }
 
 body {
-    background-color: #f8f3ed;
-    color: #3c3030;
     font-family: Arial, sans-serif;
+
+    
 }
 
 [hidden] {
@@ -32,12 +32,7 @@ body {
     justify-content: center;
     padding: 30px 20px;
 
-    background: radial-gradient(
-        circle at center,
-        #fffdf9 0%,
-        #f8f3ed 65%,
-        #eee3d9 100%
-    );
+  background: url("../assets/img/background.webp") center center / cover no-repeat;
 
     opacity: 1;
     transition: opacity 1.8s ease;

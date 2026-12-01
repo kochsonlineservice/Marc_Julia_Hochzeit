@@ -8,6 +8,15 @@ header {
     border-bottom: 1px solid #E8DCCB;
 }
 
+.navigation .nav-rueckmeldung {
+    background-color: #8B1E2D;
+    color: #FFFDF9;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
 .header-content {
     max-width: 1400px;
     min-height: 90px;
@@ -109,4 +118,20 @@ footer p:last-child {
     nav a {
         font-size: 14px;
     }
+}
+
+
+/* Rückmeldung im Menü hervorheben */
+.navigation .nav-rueckmeldung {
+    background-color: #8B1E2D;
+    color: #FFFDF9;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.navigation .nav-rueckmeldung:hover {
+    background-color: #6F1723;
+    color: #FFFDF9;
 }

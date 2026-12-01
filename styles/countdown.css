@@ -1,0 +1,119 @@
+
+/* =================================
+   COUNTDOWN – ELEGANT
+================================= */
+
+.countdown {
+    background-color: #F0EEE3;
+    padding: 90px 20px 100px;
+    text-align: center;
+    color: #4B4B2C;
+}
+
+.countdown-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ÜBERSCHRIFT */
+
+.countdown-klein {
+    color: #77745D;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+.countdown h2 {
+    display: none;
+}
+
+.countdown-datum {
+    color: #77745D;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+/* TIMER */
+
+.countdown-timer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.countdown-box {
+    background: transparent;
+    border: none;
+    padding: 10px 5px;
+}
+
+.countdown-box span {
+    display: block;
+    color: #4B4B2C;
+    font-family: Georgia, serif;
+    font-size: clamp(55px, 9vw, 110px);
+    font-weight: normal;
+    line-height: 1.1;
+    letter-spacing: -4px;
+    margin-bottom: 5px;
+}
+
+.countdown-box small {
+    display: block;
+    color: #77745D;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* ABSCHLUSS */
+
+.countdown-abschluss {
+    margin-top: 40px;
+    color: #77745D;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* HANDY */
+
+@media (max-width: 600px) {
+
+    .countdown {
+        padding: 65px 12px 75px;
+    }
+
+    .countdown-klein {
+        font-size: 19px;
+        margin-bottom: 30px;
+    }
+
+    .countdown-timer {
+        gap: 5px;
+    }
+
+    .countdown-box {
+        padding: 8px 2px;
+    }
+
+    .countdown-box span {
+        font-size: clamp(32px, 10vw, 55px);
+        letter-spacing: -2px;
+    }
+
+    .countdown-box small {
+        font-size: 10px;
+        letter-spacing: 0;
+    }
+
+    .countdown-abschluss {
+        font-size: 15px;
+    }
+}

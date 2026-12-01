@@ -44,7 +44,9 @@
     line-height: 1.8;
 }
 
-/* ZEITLEISTE */
+/* =================================
+   ZEITLEISTE
+================================= */
 
 .ablauf-liste {
     position: relative;
@@ -70,7 +72,7 @@
 .ablauf-punkt {
     position: relative;
     display: grid;
-    grid-template-columns: 90px 1fr;
+    grid-template-columns: 90px minmax(0, 1fr);
     gap: 50px;
     align-items: center;
     margin-bottom: 35px;
@@ -86,7 +88,7 @@
 .ablauf-uhrzeit {
     color: #8B1E2D;
     font-family: Georgia, serif;
-    font-size: 24px;
+    font-size: 34px;
     font-weight: normal;
     text-align: right;
 }
@@ -95,25 +97,10 @@
 
 .ablauf-details {
     position: relative;
+    min-width: 0;
     padding: 22px 28px;
     background-color: #F8F3ED;
     border: 1px solid #E8DCCB;
-}
-
-/* GOLDENER PUNKT */
-
-.ablauf-details::before {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: -48px;
-    transform: translateY(-50%);
-    width: 14px;
-    height: 14px;
-    background-color: #C6A15B;
-    border: 4px solid #FFFDF9;
-    border-radius: 50%;
-    box-sizing: content-box;
 }
 
 .ablauf-details h3 {
@@ -129,9 +116,6 @@
     font-size: 15px;
     line-height: 1.6;
 }
-
-/* RESPONSIVE */
-
 
 /* =================================
    RESPONSIVE – TABLET UND HANDY
@@ -173,23 +157,17 @@
     .ablauf-punkt {
         width: 100%;
         grid-template-columns: 55px minmax(0, 1fr);
-        gap: 25px;
+        gap: 35px;
         margin-bottom: 25px;
     }
 
     .ablauf-uhrzeit {
-        font-size: 18px;
+        font-size: 24px;
     }
 
     .ablauf-details {
         min-width: 0;
         padding: 18px 15px;
-    }
-
-    .ablauf-details::before {
-        left: -35px;
-        width: 12px;
-        height: 12px;
     }
 
     .ablauf-details h3 {
@@ -200,8 +178,6 @@
         font-size: 14px;
     }
 }
-
-
 
 /* =================================
    KORREKTUR ALTE LAYOUT-REGELN
@@ -234,5 +210,6 @@
 @media (max-width: 800px) {
     #ablauf .ablauf-punkt {
         grid-template-columns: 55px minmax(0, 1fr);
+        gap: 35px;
     }
 }

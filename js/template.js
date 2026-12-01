@@ -15,7 +15,9 @@ function getHeaderTemplate() {
                     <a href="#hochzeit">Die Hochzeit</a>
                     <a href="#ablauf">Tagesablauf</a>
                     <a href="#location">Location</a>
-                  <a href="./rueckmeldung.html">Rückmeldung</a>
+                    <a href="./rueckmeldung.html" class="nav-rueckmeldung">
+                        ♡ Rückmeldung
+                    </a>
                 </nav>
 
             </div>
@@ -47,17 +49,66 @@ function getMainTemplate() {
                     </div>
 
                     <p class="hero-datum">
-                        16. August 2027
+                        14. August 2027
                     </p>
 
                 </div>
 
                 <div class="hero-bild">
                     <img
-                        src="./assets/img/julia1.png"
+                        src="./assets/img/julia-start.jpg"
                         alt="Julia und Marc"
                     >
                 </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COUNTDOWN -->
+
+        <section class="countdown">
+
+            <div class="countdown-container">
+
+                <p class="countdown-klein">
+                    Der große Tag rückt näher
+                </p>
+
+                <h2>Wir sagen Ja!</h2>
+
+                <p class="countdown-datum">
+                    14. August 2027
+                </p>
+
+                <div class="countdown-timer">
+
+                    <div class="countdown-box">
+                        <span id="tage">000</span>
+                        <small>TAGE</small>
+                    </div>
+
+                    <div class="countdown-box">
+                        <span id="stunden">00</span>
+                        <small>STUNDEN</small>
+                    </div>
+
+                    <div class="countdown-box">
+                        <span id="minuten">00</span>
+                        <small>MINUTEN</small>
+                    </div>
+
+                    <div class="countdown-box">
+                        <span id="sekunden">00</span>
+                        <small>SEKUNDEN</small>
+                    </div>
+
+                </div>
+
+                <p class="countdown-abschluss">
+                    Wir freuen uns auf unseren gemeinsamen Tag!
+                </p>
 
             </div>
 
@@ -143,13 +194,13 @@ function getMainTemplate() {
                 <div class="hochzeit-info">
                     <span class="hochzeit-icon">♡</span>
                     <h3>Wann?</h3>
-                    <p>16. August 2027</p>
+                    <p>14. August 2027</p>
                 </div>
 
                 <div class="hochzeit-info">
                     <span class="hochzeit-icon">♡</span>
                     <h3>Wo?</h3>
-                    <p>Sonnenhof Eventlocation</p>
+                    <p>Sonnenhof Eventlocation / Gewächshaus</p>
                 </div>
 
                 <div class="hochzeit-info">
@@ -185,40 +236,83 @@ function getMainTemplate() {
             <div class="ablauf-liste">
 
                 <div class="ablauf-punkt">
-                    <span class="ablauf-uhrzeit">14:00</span>
+                    <span class="ablauf-uhrzeit">15:30</span>
                     <div class="ablauf-details">
-                        <h3>Sektempfang</h3>
-                        <p>Wir begrüßen unsere Gäste.</p>
-                    </div>
-                </div>
-
-                <div class="ablauf-punkt">
-                    <span class="ablauf-uhrzeit">15:00</span>
-                    <div class="ablauf-details">
-                        <h3>Trauung</h3>
-                        <p>Der schönste Moment unseres Tages.</p>
+                        <h3>Eintreffen der Gäste</h3>
+                        <p>Schön, dass ihr da seid - macht es euch gemütlich, bis es los geht</p>
                     </div>
                 </div>
 
                 <div class="ablauf-punkt">
                     <span class="ablauf-uhrzeit">16:00</span>
                     <div class="ablauf-details">
-                        <h3>Kaffee & Kuchen</h3>
-                        <p>Gemeinsam genießen und feiern.</p>
+                        <h3>Trauung</h3>
+                        <p>Der schönste Moment unseres Tages</p>
                     </div>
                 </div>
 
                 <div class="ablauf-punkt">
-                    <span class="ablauf-uhrzeit">18:00</span>
+                    <span class="ablauf-uhrzeit">16:30</span>
+                    <div class="ablauf-details">
+                        <h3>Anstoßen & Genießen</h3>
+                        <p>Zeit zum Drücken, Anstoßen & für kleine Snacks</p>
+                    </div>
+                </div>
+
+                <div class="ablauf-punkt">
+                    <span class="ablauf-uhrzeit">18:30</span>
                     <div class="ablauf-details">
                         <h3>Abendessen</h3>
-                        <p>Ein gemütlicher Abend mit unseren Gästen.</p>
+                        <p>Leckeres BBQ als Stärkung für den Abend - bevor die Party losgeht</p>
                     </div>
                 </div>
 
             </div>
 
         </section>
+
+
+        <!-- RÜCKMELDUNG -->
+
+        <section class="rueckmeldung-einladung">
+
+            <div class="rueckmeldung-einladung-inhalt">
+
+                <p class="rueckmeldung-klein">
+                    Wir freuen uns auf euch
+                </p>
+
+                <h2>Seid ihr dabei?</h2>
+
+                <div class="rueckmeldung-deko">
+                    <span></span>
+                    ♡
+                    <span></span>
+                </div>
+
+                <p>
+                    Wir freuen uns sehr, diesen besonderen Tag
+                    mit euch zu feiern.
+
+                    Gebt uns bitte eine kurze Rückmeldung,
+                    damit wir gemeinsam planen können.
+                </p>
+
+                <a
+                    href="./rueckmeldung.html"
+                    class="rueckmeldung-einladung-button"
+                >
+                    Jetzt Rückmeldung geben ♡
+                </a>
+
+                <p class="rueckmeldung-datum">
+                    14. August 2027 · Julia & Marc
+                </p>
+
+            </div>
+
+        </section>
+
     `;
 }
 
